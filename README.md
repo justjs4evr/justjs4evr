@@ -10,7 +10,7 @@ I am a second-year student at the Korean Minjok Leadership Academy (KMLA), inter
 
 | Project | What it is |
 | --- | --- |
-| [ult-cnn-fpga](https://github.com/justjs4evr/ult-cnn-fpga) | CNN inference accelerator in RTL on a Tang Nano 20K FPGA, offloading lane-scene inference from a Raspberry Pi on a small autonomous vehicle |
+| [ult-cnn-fpga](https://github.com/justjs4evr/ult-cnn-fpga-ksef2027) | CNN inference accelerator in RTL on a Tang Nano 20K FPGA, offloading lane-scene inference from a Raspberry Pi on a small autonomous vehicle |
 | [kast2026-sam3-glioma-08-prog-log](https://github.com/justjs4evr/kast2026-sam3-glioma-08-prog-log) | SAM3 glioma sub-region segmentation study, an interim snapshot from the KAST 2026 mentorship program (SKKU Medical Big Data Lab) |
 | [moyora](https://github.com/AVenturesKMLA/moyora) | MOYORA ([moyora.kr](https://www.moyora.kr/)): club and community platform for students. I have lead development as ex-CTO of A:Ventures |
 | [byeokjari](https://github.com/justjs4evr/byeokjari) | Byeokjari ([byeokjari.vercel.app](https://byeokjari.vercel.app)): campus poster and online ad booking service with QR tracking, built at a school hackathon. All profits go to the school |
